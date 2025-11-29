@@ -1,0 +1,129 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "none"
+  },
+  "display": {
+    "separator": " ",
+    "key": {
+      "width": 16, //21,
+      "paddingLeft": 1, //2
+    },
+    "color": "blue",
+    "size": {
+      "binaryPrefix": "jedec",
+    },
+    "percent": {
+      "type": 11
+    },
+    "bar": {
+      "border": {
+        "left": "󰹞",
+        "leftElapsed": "󰹞",
+        "right": "󰹞",
+        "rightElapsed": "󰹞"
+      },
+      "char": {
+        "total": "󰹞",
+        "elapsed": "󰹞"
+      },
+      "width": 38
+    },
+  },
+  "modules": [
+    "title",
+    "break",
+    {
+      "key": "  ",
+      "type": "colors",
+      "symbol": "circle"
+    },
+    {
+      "type": "os",
+      "key": " OS",
+      "keyColor": "32"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel",
+      "keyColor": "32"
+    },
+    {
+      "type": "shell",
+      "key": " Shell",
+      "keyColor": "33"
+    },
+    {
+      "type": "terminal",
+      "key": " Terminal",
+      "keyColor": "33"
+    },
+    {
+      "type": "packages",
+      "key": "󰮯 Packages",
+      "keyColor": "31"
+    },
+    {
+      "type": "uptime",
+      "key": "󰾨 Uptime",
+      "keyColor": "31"
+    },
+    "break",
+    {
+      "type": "host",
+      "key": " Device",
+      "keyColor": "34"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU",
+      "keyColor": "35",
+      "format": "{vendor} {name} ({cores-logical}) @ {freq-max}",
+    },
+    {
+      "type": "gpu",
+      "key": " GPU",
+      "keyColor": "35"
+    },
+    {
+      "type": "memory",
+      "key": " Memory",
+      "keyColor": "36",
+      "format": "{used} / {total} ({percentage})}"
+    },
+    {
+      "type": "battery",
+      "key": "󰁹 Battery",
+      "keyColor": "36"
+    },
+    "break",
+    {
+      "type": "disk",
+      "key": " Storage",
+      "keyColor": "35",
+      "folders": "/storage/emulated",
+      "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "disk",
+      "key": "  ",
+      "keyColor": "35",
+      "folders": "/storage/emulated",
+      "format": "{size-percentage-bar}"
+    },
+    {
+      "type": "disk",
+      "key": "󰑹 SD Card",
+      "keyColor": "35",
+      "folders": "/storage/43E7-CCA8",
+      "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "disk",
+      "key": "  ",
+      "keyColor": "35",
+      "folders": "/storage/43E7-CCA8",
+      "format": "{size-percentage-bar}"
+    },
+  ]
+}
