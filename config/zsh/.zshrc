@@ -102,3 +102,8 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# Show fastfetch
+eval fastfetch
+# Oh my posh
+eval "$(oh-my-posh init zsh --config ~/.config/oh-my-posh/themes/powerlevel10k_lean.omp.json)"

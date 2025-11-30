@@ -6,10 +6,9 @@
   "display": {
     "separator": " ",
     "key": {
-      "width": 16, //21,
-      "paddingLeft": 1, //2
+      "width": 16,
+      "paddingLeft": 1,
     },
-    "color": "blue",
     "size": {
       "binaryPrefix": "jedec",
     },
@@ -31,12 +30,15 @@
     },
   },
   "modules": [
-    "title",
-    "break",
     {
       "key": "  ",
       "type": "colors",
       "symbol": "circle"
+    },
+    {
+      "type": "title",
+      "key": " User",
+      "format": "{#32}{user-name}{#} @ {#red}{host-name}{#}"
     },
     {
       "type": "os",
@@ -68,7 +70,6 @@
       "key": "󰾨 Uptime",
       "keyColor": "31"
     },
-    "break",
     {
       "type": "host",
       "key": " Device",
@@ -77,24 +78,19 @@
     {
       "type": "cpu",
       "key": " CPU",
-      "keyColor": "35",
+      "keyColor": "34",
       "format": "{vendor} {name} ({cores-logical}) @ {freq-max}",
     },
     {
       "type": "gpu",
       "key": " GPU",
-      "keyColor": "35"
+      "keyColor": "34"
     },
     {
       "type": "memory",
       "key": " Memory",
-      "keyColor": "36",
+      "keyColor": "34",
       "format": "{used} / {total} ({percentage})}"
-    },
-    {
-      "type": "battery",
-      "key": "󰁹 Battery",
-      "keyColor": "36"
     },
     "break",
     {
