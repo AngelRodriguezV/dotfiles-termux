@@ -1,0 +1,28 @@
+{
+    "checksum": "98ef7e87586d46c7dc95087b90cd6038",
+    "wallpaper": "/data/data/com.termux/files/home/storage/downloads/Bluetooth/IMG_20251216_021706_470.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#060610",
+        "foreground": "#c0c0c3",
+        "cursor": "#c0c0c3"
+    },
+    "colors": {
+        "color0": "#060610",
+        "color1": "#AA977E",
+        "color2": "#88AB77",
+        "color3": "#9EFE79",
+        "color4": "#A1FB7A",
+        "color5": "#AEB7A1",
+        "color6": "#ACF28E",
+        "color7": "#c0c0c3",
+        "color8": "#565669",
+        "color9": "#AA977E",
+        "color10": "#88AB77",
+        "color11": "#9EFE79",
+        "color12": "#A1FB7A",
+        "color13": "#AEB7A1",
+        "color14": "#ACF28E",
+        "color15": "#c0c0c3"
+    }
+}

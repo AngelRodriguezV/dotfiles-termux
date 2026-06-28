@@ -1,0 +1,8 @@
+background = d9110915
+background-alt = 66586c
+foreground = c3c1c4
+foreground-alt = c3c1c4
+primary = E9027A
+secondary = 6C952E
+alert = DDBA28
+disabled = c3c1c4

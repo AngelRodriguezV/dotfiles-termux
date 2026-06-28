@@ -1,0 +1,29 @@
+[colors]
+ansi = [
+    "#110915",
+    "#E9027A",
+    "#6C952E",
+    "#DDBA28",
+    "#ABDC18",
+    "#6D2993",
+    "#515C94",
+    "#c3c1c4",
+]
+background = "#110915"
+brights = [
+    "#66586c",
+    "#E9027A",
+    "#6C952E",
+    "#DDBA28",
+    "#ABDC18",
+    "#6D2993",
+    "#515C94",
+    "#c3c1c4",
+]
+cursor_bg = "#c3c1c4"
+cursor_border = "#c3c1c4"
+cursor_fg = "#110915"
+foreground = "#c3c1c4"
+selection_bg = "#ABDC18"
+selection_fg = "#110915"
+

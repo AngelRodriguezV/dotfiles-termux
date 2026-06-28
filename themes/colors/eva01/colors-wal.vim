@@ -1,0 +1,23 @@
+" Special
+let wallpaper  = "/data/data/com.termux/files/home/storage/pictures/100PINT/Pins/9129106c9f62457c6310205a96be1ee2.webp.jpg"
+let background = "#110915"
+let foreground = "#c3c1c4"
+let cursor     = "#c3c1c4"
+
+" Colors
+let color0  = "#110915"
+let color1  = "#E9027A"
+let color2  = "#6C952E"
+let color3  = "#DDBA28"
+let color4  = "#ABDC18"
+let color5  = "#6D2993"
+let color6  = "#515C94"
+let color7  = "#c3c1c4"
+let color8  = "#66586c"
+let color9  = "#E9027A"
+let color10 = "#6C952E"
+let color11 = "#DDBA28"
+let color12 = "#ABDC18"
+let color13 = "#6D2993"
+let color14 = "#515C94"
+let color15 = "#c3c1c4"

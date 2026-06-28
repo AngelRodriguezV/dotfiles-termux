@@ -1,0 +1,53 @@
+colors:
+
+  primary:
+    background: "#110915"
+    foreground: "#c3c1c4"
+
+  cursor:
+    text: CellBackground
+    cursor: CellForeground
+
+  vi_mode_cursor:
+    text: CellBackground
+    cursor: CellForeground
+
+  search:
+    matches:
+      foreground: '#110915'
+      background: '#c3c1c4'
+    focused_match:
+      foreground: CellBackground
+      background: CellForeground
+
+  line_indicator:
+    foreground: None
+    background: None
+
+  footer_bar:
+    foreground: '#66586c'
+    background: '#c3c1c4'
+
+  selection:
+    text: CellBackground
+    background: CellForeground
+
+  normal:
+    black: "#110915"
+    red: "#E9027A"
+    green: "#6C952E"
+    yellow: "#DDBA28"
+    blue: "#ABDC18"
+    magenta: "#6D2993"
+    cyan: "#515C94"
+    white: "#c3c1c4"
+
+  bright:
+    black: "#66586c"
+    red: "#E9027A"
+    green: "#6C952E"
+    yellow: "#DDBA28"
+    blue: "#ABDC18"
+    magenta: "#6D2993"
+    cyan: "#515C94"
+    white: "#c3c1c4"

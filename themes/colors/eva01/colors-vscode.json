@@ -1,0 +1,14 @@
+{
+    "editor.tokenColorCustomizations": {
+       "functions":    "#E9027A", 
+        "keywords":     "#6C952E",
+        "numbers":      "#DDBA28", 
+        "strings":      "#ABDC18", 
+        "types":        "#6D2993", 
+        "variables":    "#515C94", 
+        "comments":     "#66586c"
+    },
+    "workbench.colorCustomizations": {
+        "editor.background": "#110915"
+    }
+}
